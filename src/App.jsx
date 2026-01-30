@@ -37,7 +37,7 @@
           onChange={(e)=>{
           setTitle(e.target.value)
           }}
-          className='px-5 py-2 w-full font-medium border-2 outline-none rounded' />
+          className='px-5 py-2 w-full font-medium border-2 outline-none rounded ' />
 
           <textarea
           type='text'
@@ -57,9 +57,9 @@
 
             
             {task.map((elem,idx)=>{
-              return <div key={idx} className='flex justify-between flex-col items-start relative min-h-60 w-50 rounded-2xl bg-cover text-black px-9 py-9 overflow-hidden
-              bg-[url("https://static.vecteezy.com/system/resources/previews/037/152/677/non_2x/sticky-note-paper-background-free-png.png")]'
->
+              return <div key={idx} className='flex justify-between flex-col items-start relative min-h-60 w-50 rounded-2xl bg-cover text-black px-9 py-9 overflow-hidden no-scrollbar
+              bg-[url("https://static.vecteezy.com/system/resources/previews/037/152/677/non_2x/sticky-note-paper-background-free-png.png")]'>
+                
           <div className='overflow-auto max-h-36 pr-1 no-scrollbar'>
 
             <h3 className='leading-tight text-lg font-bold'>{elem.title}</h3>
